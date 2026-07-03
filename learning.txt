@@ -1,0 +1,782 @@
+তোমার goal টা আমার খুব clear:
+
+শুধু TypeScript syntax শেখা না। এমন level এ যেতে চাও যেন NestJS, React, Next.js-এ JavaScript ব্যবহার করতে আর ইচ্ছা না করে।
+
+এটা possible, তবে একটা কথা মাথায় রাখতে হবে।
+
+৭ দিনে TypeScript master হওয়া সম্ভব না।
+কিন্তু ৭ দিনে TypeScript-এর strong foundation + professional mindset তৈরি করা সম্ভব। এরপর NestJS শেখার সময় TypeScript আর বাধা হবে না।
+
+আমি যেভাবে তোমাকে train করবো
+
+আমি শুধুমাত্র syntax শেখাবো না।
+
+প্রতিটি topic এ থাকবে
+
+Theory
+Why এটা এসেছে?
+JavaScript problem
+TypeScript solution
+Real World Example
+Interview Questions
+Practice
+Mini Project
+Day 1
+TypeScript Foundation
+
+Expected Time : 7-8 Hours
+
+Module 1
+Why TypeScript?
+
+Learn
+
+Why JS isn't enough
+Dynamic typing problem
+Runtime Error
+Compile Time Error
+
+Example
+
+function add(a,b){
+   return a+b;
+}
+
+add(10,"20")
+
+Output
+
+1020
+
+Why?
+
+Because JS doesn't know the types.
+
+Now
+
+function add(a:number,b:number){
+    return a+b;
+}
+
+add(10,"20")
+
+Compiler
+
+Argument of type string is not assignable...
+
+Understand this deeply.
+
+Module 2
+
+Install
+
+Node
+npm
+TypeScript
+ts-node
+VS Code Extension
+
+Learn
+
+tsc
+ts-node
+tsconfig.json
+Module 3
+
+Project Structure
+
+typescript-course
+
+src
+
+dist
+
+package.json
+
+tsconfig.json
+
+Understand
+
+rootDir
+
+outDir
+
+target
+
+strict
+
+include
+
+exclude
+
+module
+
+moduleResolution
+
+sourceMap
+
+noImplicitAny
+
+Don't memorize.
+
+Understand.
+
+Module 4
+
+Primitive Types
+
+string
+
+number
+
+boolean
+
+bigint
+
+symbol
+
+null
+
+undefined
+
+Practice
+
+let username:string="John"
+
+let age:number=22
+
+let isAdmin:boolean=false
+Module 5
+
+Type Inference
+
+Example
+
+let age=20
+
+Compiler knows
+
+number
+
+No need
+
+let age:number=20
+
+Understand
+
+Inference
+
+vs
+
+Annotation
+
+Module 6
+
+Type Annotation
+
+let name:string
+
+let salary:number
+
+let isMarried:boolean
+Module 7
+
+Any
+
+Unknown
+
+Never
+
+Void
+
+This is where beginners become confused.
+
+Learn
+
+any
+
+Dangerous
+
+let user:any
+
+user()
+
+user.name
+
+user.age
+
+user=100
+
+Everything works.
+
+Don't use.
+
+Unknown
+
+let value:unknown
+
+Need checking
+
+if(typeof value==="string"){
+   console.log(value.toUpperCase())
+}
+
+Never
+
+function throwError():never{
+   throw new Error()
+}
+
+Void
+
+function hello():void{
+   console.log("hello")
+}
+
+Practice
+
+30 small programs
+
+Interview Questions
+
+Difference between
+
+any
+
+unknown
+
+never
+
+void
+
+Mini Project
+
+Student Management
+
+name
+
+roll
+
+cgpa
+
+isPassed
+
+Store them with proper types.
+
+Day 2
+Objects + Arrays + Functions
+
+Topics
+
+Arrays
+
+Readonly Arrays
+
+Tuple
+
+Object Types
+
+Optional Properties
+
+Readonly Property
+
+Nested Objects
+
+Function Types
+
+Arrow Functions
+
+Default Parameters
+
+Optional Parameters
+
+Rest Parameters
+
+Return Types
+
+Function Callback
+
+Function Overloading
+
+Practice
+
+Build
+
+Employee Object
+
+Product Object
+
+Order Object
+
+Shopping Cart
+
+Mini Project
+
+Library Management
+
+Interview
+
+Difference
+
+Array vs Tuple
+
+Optional vs Undefined
+
+Readonly
+
+Rest Parameter
+
+Overloading
+
+Day 3
+Advanced Types
+
+Topics
+
+Union
+
+Literal Types
+
+Intersection
+
+Type Alias
+
+Interface
+
+Extending Interface
+
+Declaration Merging
+
+Difference
+
+Interface
+
+vs
+
+Type
+
+Mapped Types
+
+Index Signature
+
+Type Narrowing
+
+Discriminated Union
+
+Practice
+
+Payment Gateway
+
+Cash
+
+Card
+
+Bkash
+
+Nagad
+
+Every payment has different structure.
+
+Mini Project
+
+User Authentication Model
+
+Interview
+
+Interface vs Type
+
+Union vs Intersection
+
+Literal Type
+
+Day 4
+Classes Like a Backend Developer
+
+This day is VERY important for NestJS.
+
+Topics
+
+Class
+
+Object
+
+Constructor
+
+Access Modifiers
+
+Public
+
+Private
+
+Protected
+
+Readonly
+
+Static
+
+Getter
+
+Setter
+
+Parameter Properties
+
+Inheritance
+
+Super
+
+Method Override
+
+Abstract Class
+
+Implements
+
+Interface with Class
+
+Practice
+
+Build
+
+Animal
+
+Vehicle
+
+Bank Account
+
+Student
+
+Teacher
+
+Employee
+
+Mini Project
+
+School Management
+
+Interview
+
+OOP Principles
+
+Encapsulation
+
+Inheritance
+
+Polymorphism
+
+Abstraction
+
+Difference
+
+Private
+
+Protected
+
+Public
+
+Day 5
+Advanced TypeScript
+
+Topics
+
+Generics
+
+Generic Function
+
+Generic Class
+
+Generic Interface
+
+Generic Constraints
+
+keyof
+
+typeof
+
+Indexed Access
+
+Utility Types
+
+Partial
+
+Required
+
+Readonly
+
+Pick
+
+Omit
+
+Record
+
+Exclude
+
+Extract
+
+Awaited
+
+ReturnType
+
+Parameters
+
+InstanceType
+
+Practice
+
+Generic API Response
+
+Generic Pagination
+
+Generic Repository
+
+Mini Project
+
+Todo API Type System
+
+Interview
+
+Generics
+
+keyof
+
+typeof
+
+Utility Types
+
+Day 6
+Professional TypeScript
+
+Topics
+
+Modules
+
+Export
+
+Import
+
+Namespace (Historical)
+
+Type Assertions
+
+Type Guards
+
+Instanceof
+
+typeof
+
+in Operator
+
+User Defined Type Guard
+
+Optional Chaining
+
+Nullish Coalescing
+
+Non Null Assertion
+
+Enums
+
+Const Enum
+
+Template Literal Types
+
+Declaration Files
+
+Practice
+
+Build
+
+Authentication
+
+Product
+
+Invoice
+
+Order Module
+
+Mini Project
+
+E-commerce Types
+
+Interview
+
+Type Assertion
+
+vs
+
+Type Casting
+
+Type Guard
+
+Enums
+
+Day 7
+TypeScript for React & NestJS
+
+This is the most important day.
+
+React
+
+Typing Props
+
+Typing State
+
+Typing Events
+
+Typing Forms
+
+Typing API Response
+
+Typing Context API
+
+Typing useRef
+
+Typing useMemo
+
+Typing useCallback
+
+Typing Custom Hooks
+
+Generic Components
+
+Children Props
+
+NestJS
+
+DTO
+
+Class
+
+Decorators
+
+Interfaces
+
+Enums
+
+Validation
+
+Dependency Injection
+
+Repository Pattern
+
+Entity
+
+Generic Repository
+
+Exception Types
+
+Request Types
+
+Response Types
+
+Middleware Types
+
+Guards
+
+Interceptors
+
+Mini Project
+
+REST API Type Design
+
+Without writing backend.
+
+Only design
+
+User
+
+Product
+
+Order
+
+Category
+
+Review
+
+Payment
+
+JWT Payload
+
+API Response
+
+Pagination
+
+Error Response
+
+Exactly how NestJS works.
+
+Final Project (Day 7 Evening)
+
+Build the complete type definitions for an e-commerce system:
+
+src/
+
+types/
+
+entities/
+
+dto/
+
+interfaces/
+
+utils/
+
+services/
+
+repositories/
+
+constants/
+
+enums/
+
+api/
+
+index.ts
+
+Design types for:
+
+User
+Product
+Category
+Cart
+Order
+Payment
+Review
+Authentication
+API Response
+Pagination
+Error Handling
+
+This project will mirror the type architecture used in real NestJS applications.
+
+Daily Practice Routine (Recommended)
+
+Every day, follow this cycle:
+
+Learn (2 hours): Watch the relevant video sections and read the official TypeScript Handbook for the same topics.
+Code Along (2 hours): Re-type every example yourself without copy-paste.
+Practice (2 hours): Solve 20–30 small exercises covering the day's concepts.
+Mini Project (1 hour): Build the day's project from scratch.
+Revision & Interview (1 hour): Review notes and answer 15–20 interview questions aloud.
+Resources
+
+Use these throughout the week:
+
+Official TypeScript Handbook (best conceptual reference)
+Type Challenges (when you're comfortable with basics)
+Total TypeScript (excellent for advanced understanding)
+Your two YouTube courses as the primary video content
+আমি যেভাবে তোমাকে train করতে চাই
+
+তোমার React ও NestJS লক্ষ্য বিবেচনা করে আমি এই ৭ দিনের roadmap-কে একটি premium bootcamp-এর মতো নিতে চাই।
+
+প্রতিদিন আমি দিতে পারি:
+
+📖 Deep theory (কেন এই feature এসেছে)
+⚠️ Common mistakes
+🧠 Memory tricks
+💼 Real-world examples (React + Next.js + NestJS)
+💻 40–80 coding exercises
+🚀 1 mini project
+❓ 20–30 interview questions (basic → advanced)
+🎯 Homework ও review questions
+
+এভাবে শেষ করলে TypeScript শুধু "ব্যবহার" করতে পারবে না, বরং TypeScript-এর type system নিয়ে আত্মবিশ্বাসের সাথে কাজ করতে পারবে—যা React, Next.js এবং বিশেষ করে NestJS-এ অনেক বড় সুবিধা দেবে।
